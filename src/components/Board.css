@@ -1,0 +1,22 @@
+.board {
+  display: flex;
+  gap: 16px;
+  padding: 16px 24px 24px 24px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.board::-webkit-scrollbar {
+  height: 6px;
+}
+
+.board::-webkit-scrollbar-thumb {
+  background-color: #C1C7D0;
+  border-radius: 6px;
+}
+
+.board::-webkit-scrollbar-track {
+  background-color: #F4F5F7;
+}
